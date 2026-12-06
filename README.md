@@ -66,7 +66,7 @@ are stored in Google Drive.
 ![External Credit Score](images/external_score.png)
 
 ## Author
-**Mayur Shivaji Kakade**
+**Tanashree Avinash Done**
 
 PGCP – Big Data Analytics  
 C-DAC Kharghar  
